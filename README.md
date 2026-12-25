@@ -1,5 +1,9 @@
 # lemonsqueezy-to-paddle-dodo-kit
 
+![Tests](https://img.shields.io/badge/tests-35%20passed%20(pytest%20%2B%20Node%2022)-10b981) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+![CLI Migration Audit Preview](assets/cli-audit-preview.png)
+
 Zero-dependency toolkit for moving a Lemon Squeezy store to **Paddle Billing, Dodo Payments or Creem** before Lemon Squeezy stops processing payments on **2027-03-31**, with a bridge that keeps the license keys your customers already have.
 
 > **Don't have time to migrate yourself?** Kent (@0xnut6) delivers a tested migration pull request within 48h: [marginlumen.com/migrate/lemon-squeezy](https://marginlumen.com/migrate/lemon-squeezy/). Fixed price $299 / $599 / $799, sandbox only. Questions: [support@marginlumen.com](mailto:support@marginlumen.com).
