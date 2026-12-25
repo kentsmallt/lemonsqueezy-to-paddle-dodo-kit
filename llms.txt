@@ -1,0 +1,41 @@
+# lemonsqueezy-to-paddle-dodo-kit
+
+> Zero-dependency open-source toolkit for moving a Lemon Squeezy store to Paddle Billing, Dodo Payments or Creem before Lemon Squeezy stops processing payments on 2027-03-31. It audits exported subscriptions, license keys and products, maps Lemon Squeezy webhook events to a normalized billing event plus Paddle/Dodo equivalents, and preserves existing license key strings and activation counts in your own database.
+
+Maintainer: Kent (@0xnut6). License: MIT.
+
+## Why license keys matter
+
+- Lemon Squeezy closed new store sign-ups on 2026-11-16 and stops processing payments, including subscription renewals, on 2027-03-31. No extension is planned.
+- Lemon Squeezy's comparison page lists "Digital fulfillment and license keys" as included in Lemon Squeezy and not included in Stripe Managed Payments.
+- Paddle's migration mapping lists license keys, files and download links as "yours to rebuild".
+- Dodo Migrate documents importing license keys from Lemon Squeezy but states it does not migrate subscriptions, payment history or saved cards.
+- Creem documents built-in license keys and file delivery.
+
+## Files
+
+- [README.md](README.md): problem statement, quickstart, sample output, webhook mapping table.
+- [ls_migrate_audit.py](ls_migrate_audit.py): Python 3.10+ CLI. `python3 ls_migrate_audit.py examples --json` returns a structured report.
+- [adapters/normalize.ts](adapters/normalize.ts): Lemon Squeezy webhook -> normalized billing event (schema billing.normalized.v1) and X-Signature verification.
+- [adapters/ls-to-paddle-webhook.ts](adapters/ls-to-paddle-webhook.ts): adds the Paddle Billing event mapping.
+- [adapters/ls-to-dodo-webhook.ts](adapters/ls-to-dodo-webhook.ts): adds the Dodo Payments event mapping.
+- [sql/license_key_bridge.sql](sql/license_key_bridge.sql): PostgreSQL/SQLite schema that stores original key strings, status, activation limits and activation counts.
+- [sql/import_license_keys.py](sql/import_license_keys.py): idempotent importer for license key exports (JSON or CSV) and optional activation instances.
+- [examples/](examples/): fictional sample exports and webhook payloads.
+
+## JSON report fields (schema_version 1.0)
+
+- days_until_shutdown, shutdown_date
+- subscriptions.active_or_live, subscriptions.by_status, subscriptions.live_paid_by_paypal
+- license_keys.at_risk_if_not_preserved, license_keys.activations_to_carry_over, license_keys.expired, license_keys.disabled
+- webhooks.events[] with lemon_squeezy, normalized, paddle, dodo
+- estimate.estimated_hours and breakdown
+- recommendation.recommended (paddle | dodo | creem), ranking, caveats
+- warnings[], checklist[]
+
+Exit codes: 0 ok, 2 input error, 3 risk found when --fail-on-risk is set.
+
+## Done-for-you migration
+
+- https://marginlumen.com/migrate/lemon-squeezy/ : tested migration pull request within 48h. $299 Migration PR (checkout + webhooks), $599 Subscriptions + Signing Secret Cutover, $799 Dual-Track Legacy License Key Verification API.
+- Contact: support@marginlumen.com

@@ -1,0 +1,10 @@
+id,store_id,customer_id,order_id,product_id,user_name,user_email,key,key_short,activation_limit,instances_count,disabled,status,expires_at,created_at
+7001,42,601,9101,73,Ivy Nakamura,ivy.nakamura@example.com,3f1c2a9e-6b7d-4c8e-9f10-2a3b4c5d6e7f,XXXX-2a3b4c5d6e7f,3,2,0,active,,2025-03-12T10:00:00.000000Z
+7002,42,602,9102,73,Jack Wilson,jack.wilson@example.com,8a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d,XXXX-0e1f2a3b4c5d,3,3,0,active,,2025-04-01T10:00:00.000000Z
+7003,42,603,9103,73,Kara Singh,kara.singh@example.com,b7c8d9e0-f1a2-4b3c-8d4e-5f6a7b8c9d0e,XXXX-5f6a7b8c9d0e,0,1,0,active,,2025-05-20T10:00:00.000000Z
+7004,42,604,9104,74,Leo Fischer,leo.fischer@example.com,c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f,XXXX-0a1b2c3d4e5f,1,0,0,inactive,,2026-12-01T10:00:00.000000Z
+7005,42,605,9105,74,Mia Lopez,mia.lopez@example.com,d4e5f6a7-b8c9-4d0e-9f1a-2b3c4d5e6f70,XXXX-2b3c4d5e6f70,2,1,0,expired,2026-06-30T00:00:00.000000Z,2025-06-30T10:00:00.000000Z
+7006,42,606,9106,73,Noah Brown,noah.brown@example.com,e5f6a7b8-c9d0-4e1f-8a2b-3c4d5e6f7081,XXXX-3c4d5e6f7081,3,1,1,disabled,,2025-07-15T10:00:00.000000Z
+7007,42,607,9107,74,Olivia Wang,olivia.wang@example.com,f6a7b8c9-d0e1-4f2a-9b3c-4d5e6f708192,XXXX-4d5e6f708192,2,2,0,active,2027-09-01T00:00:00.000000Z,2026-09-01T10:00:00.000000Z
+7008,42,608,9108,73,Paul Dubois,paul.dubois@example.com,a7b8c9d0-e1f2-4a3b-8c4d-5e6f70819203,XXXX-5e6f70819203,5,6,0,active,,2025-08-08T10:00:00.000000Z
+7009,42,609,9109,73,Quinn Murphy,quinn.murphy@example.com,3f1c2a9e-6b7d-4c8e-9f10-2a3b4c5d6e7f,XXXX-2a3b4c5d6e7f,3,2,0,active,,2025-03-12T10:00:00.000000Z

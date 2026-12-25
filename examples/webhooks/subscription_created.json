@@ -1,0 +1,28 @@
+{
+  "meta": { "event_name": "subscription_created", "custom_data": { "user_id": "u_501" } },
+  "data": {
+    "type": "subscriptions",
+    "id": "1001",
+    "attributes": {
+      "store_id": 42,
+      "customer_id": 501,
+      "order_id": 9001,
+      "order_item_id": 8001,
+      "product_id": 71,
+      "variant_id": 301,
+      "product_name": "PixelForge Pro",
+      "variant_name": "Monthly",
+      "user_name": "Ava Chen",
+      "user_email": "ava.chen@example.com",
+      "status": "active",
+      "payment_processor": "stripe",
+      "cancelled": false,
+      "trial_ends_at": null,
+      "renews_at": "2027-01-14T09:12:00.000000Z",
+      "ends_at": null,
+      "created_at": "2025-06-14T09:12:00.000000Z",
+      "updated_at": "2025-06-14T09:12:00.000000Z",
+      "test_mode": false
+    }
+  }
+}

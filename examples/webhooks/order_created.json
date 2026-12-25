@@ -1,0 +1,25 @@
+{
+  "meta": { "event_name": "order_created", "custom_data": { "user_id": "u_123" } },
+  "data": {
+    "type": "orders",
+    "id": "9101",
+    "attributes": {
+      "store_id": 42,
+      "customer_id": 601,
+      "identifier": "5d3c2b1a-0000-4000-8000-000000009101",
+      "order_number": 101,
+      "user_name": "Ivy Nakamura",
+      "user_email": "ivy.nakamura@example.com",
+      "currency": "USD",
+      "subtotal": 4900,
+      "tax": 0,
+      "total": 4900,
+      "status": "paid",
+      "refunded": false,
+      "first_order_item": { "id": 8101, "order_id": 9101, "product_id": 73, "variant_id": 310, "product_name": "PixelForge Desktop", "variant_name": "Lifetime license", "price": 4900 },
+      "created_at": "2025-03-12T10:00:00.000000Z",
+      "updated_at": "2025-03-12T10:00:00.000000Z",
+      "test_mode": false
+    }
+  }
+}

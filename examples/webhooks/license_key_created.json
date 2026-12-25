@@ -1,0 +1,25 @@
+{
+  "meta": { "event_name": "license_key_created" },
+  "data": {
+    "type": "license-keys",
+    "id": "7001",
+    "attributes": {
+      "store_id": 42,
+      "customer_id": 601,
+      "order_id": 9101,
+      "order_item_id": 8101,
+      "product_id": 73,
+      "user_name": "Ivy Nakamura",
+      "user_email": "ivy.nakamura@example.com",
+      "key": "3f1c2a9e-6b7d-4c8e-9f10-2a3b4c5d6e7f",
+      "key_short": "XXXX-2a3b4c5d6e7f",
+      "activation_limit": 3,
+      "instances_count": 2,
+      "disabled": 0,
+      "status": "active",
+      "expires_at": null,
+      "created_at": "2025-03-12T10:00:05.000000Z",
+      "updated_at": "2025-03-12T10:00:05.000000Z"
+    }
+  }
+}

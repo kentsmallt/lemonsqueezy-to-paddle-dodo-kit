@@ -1,0 +1,7 @@
+[
+  { "id": 301, "product_id": 71, "product_name": "PixelForge Pro", "name": "Monthly", "price": 1200, "is_subscription": true, "interval": "month", "interval_count": 1, "has_license_keys": false },
+  { "id": 302, "product_id": 71, "product_name": "PixelForge Pro", "name": "Yearly", "price": 9900, "is_subscription": true, "interval": "year", "interval_count": 1, "has_license_keys": false },
+  { "id": 305, "product_id": 72, "product_name": "PixelForge Team", "name": "Monthly", "price": 2900, "is_subscription": true, "interval": "month", "interval_count": 1, "has_license_keys": false },
+  { "id": 310, "product_id": 73, "product_name": "PixelForge Desktop", "name": "Lifetime license", "price": 4900, "is_subscription": false, "interval": null, "has_license_keys": true },
+  { "id": 311, "product_id": 74, "product_name": "PixelForge Plugin", "name": "Annual license", "price": 1900, "is_subscription": false, "interval": null, "has_license_keys": true }
+]

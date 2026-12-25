@@ -1,0 +1,26 @@
+{
+  "meta": { "event_name": "subscription_updated" },
+  "data": {
+    "type": "subscriptions",
+    "id": "1004",
+    "attributes": {
+      "store_id": 42,
+      "customer_id": 504,
+      "order_id": 9004,
+      "product_id": 72,
+      "variant_id": 305,
+      "product_name": "PixelForge Team",
+      "variant_name": "Monthly",
+      "user_name": "Dev Patel",
+      "user_email": "dev.patel@example.com",
+      "status": "past_due",
+      "payment_processor": "stripe",
+      "cancelled": false,
+      "renews_at": "2026-12-21T07:30:00.000000Z",
+      "ends_at": null,
+      "created_at": "2025-11-21T07:30:00.000000Z",
+      "updated_at": "2026-12-22T07:30:00.000000Z",
+      "test_mode": false
+    }
+  }
+}
