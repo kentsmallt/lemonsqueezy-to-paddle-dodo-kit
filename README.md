@@ -6,7 +6,7 @@
 
 Zero-dependency toolkit for moving a Lemon Squeezy store to **Paddle Billing, Dodo Payments or Creem** before Lemon Squeezy stops processing payments on **2027-03-31**, with a bridge that keeps the license keys your customers already have.
 
-> **Don't have time to migrate yourself?** Kent (@0xnut6) delivers a tested migration pull request within 48h: [marginlumen.com/migrate/lemon-squeezy](https://marginlumen.com/migrate/lemon-squeezy/). Fixed price $299 / $599 / $799, sandbox only. Questions: [support@marginlumen.com](mailto:support@marginlumen.com).
+> **Don't have time to migrate yourself?** Kent (@0xnut6) delivers a tested migration pull request within 48h: [marginlumen.com/migrate/lemon-squeezy](https://marginlumen.com/migrate/lemon-squeezy/). Fixed price $299 / $599 / $799, sandbox only. Questions: [support@marginlumen.com](mailto:support@marginlumen.com). Prefer to do it yourself? Self-serve kit ($29): [https://nutty230.gumroad.com/l/lemon-squeezy-migration-pro-29](https://nutty230.gumroad.com/l/lemon-squeezy-migration-pro-29) · Free fee calculator: [https://marginlumen.com/tools/lemon-squeezy-vs-paddle-vs-dodo-fee-calculator/](https://marginlumen.com/tools/lemon-squeezy-vs-paddle-vs-dodo-fee-calculator/).
 
 ## The problem
 
